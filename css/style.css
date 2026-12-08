@@ -2933,3 +2933,48 @@ ul.container {
   padding-top: 0;
   margin-top: 28px;
 }
+
+/* ---------- Motion restored on top of the calm theme ----------
+   Hero copy settles in line by line, and cards in a grid fade up with a light stagger. */
+.hero__content > * {
+  animation: rise 1s var(--ease-calm) both;
+}
+
+.hero__content > :nth-child(2) { animation-delay: 0.1s; }
+.hero__content > :nth-child(3) { animation-delay: 0.2s; }
+.hero__content > :nth-child(4) { animation-delay: 0.3s; }
+.hero__content > :nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+[data-reveal] {
+  transition: opacity 0.8s var(--ease-calm), transform 0.8s var(--ease-calm);
+}
+
+.services-grid > [data-reveal]:nth-child(3n+2),
+.card-grid > [data-reveal]:nth-child(3n+2),
+.reviews > [data-reveal]:nth-child(3n+2) {
+  transition-delay: 0.1s;
+}
+
+.services-grid > [data-reveal]:nth-child(3n),
+.card-grid > [data-reveal]:nth-child(3n),
+.reviews > [data-reveal]:nth-child(3n) {
+  transition-delay: 0.2s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__content > * {
+    animation: none;
+  }
+
+  [data-reveal] {
+    transition: none;
+    transition-delay: 0s;
+  }
+}
