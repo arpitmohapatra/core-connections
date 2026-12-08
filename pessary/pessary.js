@@ -1,5 +1,12 @@
 (function(){
   document.documentElement.classList.add('js');
+  var toggle=document.querySelector('.nav-toggle'), nav=document.getElementById('site-nav');
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
   var items=document.querySelectorAll('.tl li');
   if('IntersectionObserver' in window && items.length){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
