@@ -71,10 +71,8 @@
     });
   }
 
+  // Hover is a soft pulse only: the client asked to drop the 120deg ring spin ("flip").
   function hover(svg) {
-    svg.querySelectorAll('.rings').forEach(function (g) {
-      anim(g, [{ transform: 'rotate(0deg)' }, { transform: 'rotate(120deg)' }], { duration: 700, fill: 'none' });
-    });
     svg.querySelectorAll('.core').forEach(function (e) {
       anim(e, [{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(1)' }],
         { duration: 700, fill: 'none', easing: 'ease-in-out' });
