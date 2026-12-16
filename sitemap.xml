@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://arpitmohapatra.github.io/core-connections/home.html</loc>
+    <loc>https://arpitmohapatra.github.io/core-connections/</loc>
   </url>
   <url>
     <loc>https://arpitmohapatra.github.io/core-connections/about.html</loc>
-  </url>
-  <url>
-    <loc>https://arpitmohapatra.github.io/core-connections/team.html</loc>
   </url>
   <url>
     <loc>https://arpitmohapatra.github.io/core-connections/services.html</loc>
@@ -35,5 +32,8 @@
   </url>
   <url>
     <loc>https://arpitmohapatra.github.io/core-connections/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://arpitmohapatra.github.io/core-connections/policies.html</loc>
   </url>
 </urlset>
