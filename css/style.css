@@ -3148,3 +3148,52 @@ ul.container {
 .links-band .social {
   margin-top: 0;
 }
+
+/* Home hero: social icons and inclusive flags row */
+.hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 14px;
+  margin-top: 1.25rem;
+}
+
+.hero__meta .social {
+  margin-top: 0;
+}
+
+.hero__meta .social a {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+
+.hero__meta .social a:hover {
+  background: var(--color-accent);
+  color: #1e2a05;
+}
+
+.hero__meta-divider {
+  width: 1px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.hero__flags {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero__flags img {
+  height: 26px;
+  width: auto;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.22), 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 360px) {
+  .hero__meta-divider {
+    display: none;
+  }
+}
