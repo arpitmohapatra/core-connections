@@ -5,7 +5,7 @@ Usage (from anywhere):
     python3 print/signage/src/build.py
 
 1. Writes assets/qr-opc.svg, the QR code on the A-frame, pointing at OPC_URL.
-   Change OPC_URL (e.g. once ottawapessaryclinic.ca is live) and rebuild.
+   Change OPC_URL if the OPC site moves to a permanent domain, then rebuild.
 2. Prints each *.html page here to ../<name>.pdf with headless Chrome. Page
    size comes from each page's @page rule, so the PDFs are at true size.
 """

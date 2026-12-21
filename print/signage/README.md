@@ -23,7 +23,8 @@ A-frame: choose option 1 (2a + 2b, one clinic per side) **or** option 2 (2c on b
   actually landscape, the layouts need re-flowing.
 - The QR code points to `https://arpitmohapatra.github.io/core-connections/pessary/`
   (the current home of the OPC site). Update `OPC_URL` in `src/build.py` and
-  rebuild before printing if the clinic moves to its own domain.
+  rebuild before printing if the OPC site moves to a permanent domain
+  (ottawapessaryclinic.ca is not available).
 
 ## Editing and rebuilding
 Sources are in `src/` (one HTML page per sign, shared `signs.css`, logos in
