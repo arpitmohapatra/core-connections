@@ -2989,7 +2989,7 @@ ul.container {
   font-size: clamp(2.25rem, 4.6vw, 3.75rem);
 }
 
-.hero__stack span {
+.hero__stack > span {
   display: block;
 }
 
@@ -3195,5 +3195,145 @@ ul.container {
 @media (max-width: 360px) {
   .hero__meta-divider {
     display: none;
+  }
+}
+
+/* =====================================================================
+   Home kinetic animations (restored from trifold-brochure branch)
+   Word-by-word rising headlines, stronger push-in hero photo, springy
+   buttons/reveals/card lift-and-tilt, playful team photo hover, tabular
+   count-up stats. Respects prefers-reduced-motion.
+   ===================================================================== */
+:root {
+  --ease-pop: cubic-bezier(.34, 1.56, .64, 1);
+}
+
+/* Buttons: spring lift & scale */
+.btn {
+  transition: transform 0.4s var(--ease-pop), background 0.2s ease, color 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.btn--primary:active,
+.btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Hero: stronger Ken Burns push-in + word-by-word rising headline */
+@keyframes kb {
+  from { transform: scale(1); }
+  to { transform: scale(1.14); }
+}
+
+.hero__content > h1 {
+  animation: none;
+}
+
+.hero__stack > span .rise-word {
+  display: inline-block;
+}
+
+.rise-word {
+  display: inline-block;
+  animation: rise-word 0.6s var(--ease-pop) both;
+  animation-delay: calc(var(--i) * 90ms + 120ms);
+}
+
+.rise-word--hl {
+  color: var(--color-accent);
+}
+
+@keyframes rise-word {
+  from {
+    opacity: 0;
+    transform: translateY(0.55em);
+  }
+}
+
+/* Scroll reveals: springier rise & slight scale with sibling stagger */
+[data-reveal] {
+  transform: translateY(1.75rem) scale(0.98);
+  transition: opacity 0.6s ease, transform 0.7s var(--ease-pop);
+}
+
+[data-reveal].is-visible {
+  transform: none;
+}
+
+.pillar-grid > [data-reveal]:nth-child(2n),
+.svc-grid > [data-reveal]:nth-child(2n),
+.services-grid > [data-reveal]:nth-child(2n),
+.card-grid > [data-reveal]:nth-child(2n),
+.reviews > [data-reveal]:nth-child(2n) {
+  transition-delay: 0.08s;
+}
+
+.pillar-grid > [data-reveal]:nth-child(3n),
+.svc-grid > [data-reveal]:nth-child(3n),
+.services-grid > [data-reveal]:nth-child(3n),
+.card-grid > [data-reveal]:nth-child(3n),
+.reviews > [data-reveal]:nth-child(3n) {
+  transition-delay: 0.16s;
+}
+
+/* Cards: spring lift + subtle tilt on hover */
+.value-card,
+.review,
+.service-card,
+.svc-card,
+.quote-card {
+  transition: transform 0.45s var(--ease-pop), box-shadow 0.45s ease;
+}
+
+.value-card:hover,
+.review:hover,
+.service-card:hover,
+.svc-card:hover,
+.quote-card:hover {
+  transform: translateY(-8px) rotate(-1.5deg);
+  box-shadow: 0 18px 36px rgba(54, 44, 94, 0.22);
+}
+
+/* Team photos: spring zoom + subtle tilt */
+.team-mini__photo img,
+.team-card__frame img {
+  transition: transform 0.5s var(--ease-pop);
+}
+
+.team-mini__item:hover img,
+.team-card:hover .team-card__frame img {
+  transform: scale(1.04) rotate(-0.8deg);
+}
+
+/* Stats count up (see js/main.js): tabular figures keep width steady */
+.stat-row .stat b {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__media img,
+  .rise-word {
+    animation: none;
+  }
+
+  .btn:hover,
+  .btn:active,
+  .value-card:hover,
+  .review:hover,
+  .service-card:hover,
+  .svc-card:hover,
+  .quote-card:hover,
+  .team-mini__item:hover img,
+  .team-card:hover .team-card__frame img {
+    transform: none;
+  }
+
+  [data-reveal] {
+    transform: none;
+    transition: none;
+    transition-delay: 0s;
   }
 }
