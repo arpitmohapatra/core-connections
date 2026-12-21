@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="signs.css">
+<title>A-frame insert – both clinics stacked – 15.5 x 35.5 in</title>
+<style>
+  @page { size: 15.5in 35.5in; margin: 0; }
+  .sheet { width: 15.5in; height: 35.5in; background: #fff; }
+  .cc-half { width: 100%; height: 19in; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .cc-half .logo { width: 9.6in; }
+  .cc-half ul { list-style: none; margin-top: 1.1in; display: grid; gap: .5in; width: 12.4in; }
+  .cc-half li { position: relative; padding-left: .78in; font-weight: 700; font-size: .6in; line-height: 1.1; color: var(--cc-indigo); }
+  .cc-half li::before { content: ""; position: absolute; left: 0; top: .15in; width: .34in; height: .34in; border-radius: 50%; background: var(--cc-lime); }
+  .opc-half { width: 100%; flex: 1; background: var(--opc-cream); border-top: .16in solid var(--opc-teal);
+              display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .opc-half .logo { width: 12.2in; }
+  .opc-half .sub { margin-top: .6in; text-align: center; font-weight: 700; font-size: .62in; line-height: 1.25; color: var(--opc-teal); }
+  .opc-half .sub .amp { color: var(--opc-coral); }
+  .opc-row { margin-top: .9in; display: flex; align-items: center; gap: .7in; }
+  .qr { background: #fff; padding: .3in; border-radius: .25in; box-shadow: 0 0 0 .04in #e7dfd6; }
+  .qr img { width: 5.6in; height: 5.6in; }
+  .opc-row p { font-family: "Figtree", sans-serif; font-weight: 700; font-size: .62in; line-height: 1.25; color: var(--opc-navy); }
+  .opc-row p span { display: block; margin-top: .3in; font-weight: 600; font-size: .5in; color: var(--opc-teal); }
+</style></head>
+<body class="cc">
+  <div class="sheet">
+    <section class="cc-half">
+      <img class="logo" src="assets/cc-logo-stacked.svg" alt="Core Connections Physiotherapy">
+      <ul>
+      <li>Pelvic Health Physiotherapy</li>
+      <li>Pre &amp; Postnatal Physiotherapy</li>
+      <li>Orthopedic &amp; Sports Physiotherapy</li>
+      <li>Hypermobility &amp; Ehlers&#8209;Danlos</li>
+      <li>Vestibular Physiotherapy</li>
+      <li>Adults 60+</li>
+      <li>Group Classes</li>
+      </ul>
+    </section>
+    <section class="opc-half opc">
+      <img class="logo" src="assets/opc-logo-horizontal.svg" alt="Ottawa Pessary Clinic">
+      <p class="sub">Pessary Fitting <span class="amp">&amp;</span> Pelvic Health Physiotherapy</p>
+      <div class="opc-row">
+        <div class="qr"><img src="assets/qr-opc.svg" alt="QR code"></div>
+        <p>Scan to<br>learn more<span>613-291-2956</span></p>
+      </div>
+    </section>
+  </div>
+</body></html>

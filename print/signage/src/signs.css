@@ -1,0 +1,38 @@
+/* Shared print styles for the clinic signage.
+   Each page sets its own @page size in inches; everything else is sized in
+   inches too, so the PDF is drawn at true print size. Logos are the outlined
+   SVGs from the website, so they stay vector in the PDF. */
+
+:root {
+  /* Core Connections */
+  --cc-peri: #5c68a0;
+  --cc-indigo: #3f4a87;
+  --cc-lime: #8cc63f;
+  --cc-ink: #1b1730;
+  --cc-tint: #f1f2f9;
+  /* Ottawa Pessary Clinic */
+  --opc-navy: #1f2f4d;
+  --opc-teal: #2b6a64;
+  --opc-sage: #5b9384;
+  --opc-coral: #d98574;
+  --opc-cream: #fbf8f4;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  overflow: hidden;
+}
+.cc { font-family: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif; color: var(--cc-ink); }
+.opc { font-family: "Figtree", "Helvetica Neue", Arial, sans-serif; color: var(--opc-navy); }
+
+.sheet {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+.sheet img { display: block; }
