@@ -21,10 +21,9 @@ A-frame: choose option 1 (2a + 2b, one clinic per side) **or** option 2 (2c on b
   bleed version if the shop requires one.
 - The A-frame is set portrait (15.5″ wide × 35.5″ tall). If the insert is
   actually landscape, the layouts need re-flowing.
-- The QR code points to `https://arpitmohapatra.github.io/core-connections/pessary/`
-  (the current home of the OPC site). Update `OPC_URL` in `src/build.py` and
-  rebuild before printing if the OPC site moves to a permanent domain
-  (ottawapessaryclinic.ca is not available).
+- The QR code points to `https://core-connections.ca/pessary/`. That address must
+  serve the OPC site before the A-frame is printed. To change it, edit `OPC_URL`
+  in `src/build.py` and rebuild.
 
 ## Editing and rebuilding
 Sources are in `src/` (one HTML page per sign, shared `signs.css`, logos in

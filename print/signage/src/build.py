@@ -15,7 +15,7 @@ import sys
 
 import segno
 
-OPC_URL = "https://arpitmohapatra.github.io/core-connections/pessary/"
+OPC_URL = "https://core-connections.ca/pessary/"
 
 CHROME_CANDIDATES = [
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
