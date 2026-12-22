@@ -1,0 +1,15 @@
+/*
+ * Adjustments for content stored as WordPress blocks. Loaded on every page,
+ * after the design's own stylesheet.
+ */
+
+/* Footer text that used inline styles in the static site. */
+.footer-brand__blurb { color: rgba(255, 255, 255, 0.7); font-size: 0.92rem; max-width: 32ch; }
+.footer-brand__opc { margin-top: var(--space-xs); font-size: 0.92rem; }
+
+/* 404 page spacing. */
+.cc-u-mt-md { margin-top: var(--space-md); }
+
+/* Blog listing. */
+.post-summary + .post-summary { margin-top: var(--space-lg, 3rem); }
+

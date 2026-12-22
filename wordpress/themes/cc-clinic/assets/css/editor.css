@@ -1,0 +1,8 @@
+/*
+ * Editor-only tweaks so staff can see the structure while editing. Animations
+ * are paused and scroll-reveal content is shown, since the editor has no scroll
+ * triggers.
+ */
+.editor-styles-wrapper .is-reveal { opacity: 1 !important; transform: none !important; }
+.editor-styles-wrapper *, .editor-styles-wrapper *::before { animation: none !important; }
+.editor-styles-wrapper .cc-unwrap { margin: 0; display: inline-block; }
