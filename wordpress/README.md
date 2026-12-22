@@ -20,6 +20,8 @@ node convert.mjs                      # static pages → build/pages.json (+ con
 node push.mjs local                   # photos + pages → local WordPress
 python3 -m http.server 8090 --directory ../.. &   # serve the static site for comparison
 node verify.mjs                       # editor validity + output vs static + screenshots
+node hover-check.mjs                  # no link turns invisible on hover
+node sanity.mjs                       # links, anchors, images, fonts, console errors, phone menu, overflow
 ```
 
 ## How the content stays faithful

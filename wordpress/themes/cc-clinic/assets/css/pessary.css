@@ -112,6 +112,7 @@ dl.facts dt{font-weight:700} dl.facts dd{margin:0;min-width:0;overflow-wrap:anyw
 /* footer */
 footer{background:var(--navy);color:#dfe6f2;padding:56px 0 28px;font-size:.98rem}
 footer a{color:#fff}
+footer a:hover{color:var(--blush)} /* the global a:hover is navy, which vanished on the navy footer */
 footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
 footer h2{font-size:1.15rem;color:#fff}
 footer ul{list-style:none;padding:0;margin:0}

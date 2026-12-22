@@ -85,7 +85,7 @@ add_action( 'wp_enqueue_scripts', function () {
 		wp_enqueue_style( 'cc-fonts', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&family=JetBrains+Mono:wght@500;700&display=swap', array(), null );
 		wp_enqueue_style( 'cc-splash', cc_asset( 'css/splash.css' ), array( 'cc-fonts' ), cc_ver( 'css/splash.css' ) );
 	} elseif ( cc_is_pessary() ) {
-		wp_enqueue_style( 'cc-fonts', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&family=JetBrains+Mono:wght@500;700&display=swap', array(), null );
+		wp_enqueue_style( 'cc-fonts', 'https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;600;700&display=swap', array(), null );
 		wp_enqueue_style( 'cc-pessary', cc_asset( 'css/pessary.css' ), array( 'cc-fonts' ), cc_ver( 'css/pessary.css' ) );
 		wp_enqueue_script( 'cc-pessary', cc_asset( 'js/pessary.js' ), array( 'cc-shim' ), cc_ver( 'js/pessary.js' ), true );
 	} else {
